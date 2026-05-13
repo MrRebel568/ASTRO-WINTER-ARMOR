@@ -1,0 +1,342 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background-color: #e9e0d7;
+}
+
+main{
+    height: 100%;
+    width: 100%;
+}
+
+nav{
+    padding: 14px 310px 14px 310px;
+    display: flex;
+    align-items: center;
+    justify-content:  space-between;
+}
+
+nav .left{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+nav .left .logo p strong{
+    margin-right: 50px;
+    font-weight: 900;
+    font-size: 25px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.logo-dot{
+    color: #fd0909;
+}
+
+nav .left ul{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    font-weight: 100;
+}
+
+nav ul li a{
+    color: black;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 100;
+}
+
+nav .right ul{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+    font-weight: 100;
+}
+
+nav .right{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+}
+
+.ri-search-line{
+    font-size: 20px;
+    font-weight: 500;
+}
+.ri-shopping-cart-line{
+    font-size: 20px;
+    font-weight: 500;
+}
+.ri-user-line{
+    font-size: 20px;
+    font-weight: 500;
+}
+
+hr{
+    margin-left: 10px;
+    margin-right: 10px;
+    margin: 0px 18% 0px 18%;
+}
+
+.mainjacket{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 60px;
+    padding: 4px 19% 0px 19%;
+}
+
+.hero-left{
+    width: 32%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: black;
+    margin-left: 15px;
+}
+.hero-left .eyebrow{
+    letter-spacing: 1px;
+    line-height: 20px;
+    font-size: 15px;
+    font-weight: 700;
+    color: rgb(255, 166, 0);
+    margin-top: 15px;
+}
+
+.hero-left h1{
+    height: 100px;
+    font-size: 43px;
+    font-weight: 900;
+    line-height: 1.1;
+    letter-spacing: 1px;
+}
+
+.hero-left .price{
+    font-size: 15px;
+    font-weight: 700;
+    font-size: 25px;
+    margin-top: 17%;
+    color: #3a3a38;
+}
+
+.hero-divider{
+    width: 200px;
+    height: 1px;
+    background-color: #141413;
+}
+
+.hero-left h3{
+    font-size: 16px;
+    letter-spacing: 2px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 500;
+}
+.hero-left .desc{
+    font-size: 14px;
+    line-height: 1.5;
+    color: #6f6258;
+}
+
+.hero-left .read-more{
+    font-size: 17px;
+    font-weight: 600;
+    color: black;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+
+.hero-left .read-more:hover span i{
+    display: inline-block;
+    transform: rotate(90deg);
+    color: rgb(255, 166, 0);
+}
+
+
+.hero-divider{
+    width: 230px;
+    height: 1px;
+    background-color: #141413;
+}
+
+.mainjacket figure{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mainjacket figure img{
+    width: 140%;
+    margin-top: 10px;
+    margin-left: 11%;
+}
+
+.hero-right{
+    width: 32%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    color: black;
+    margin-left: 15px;
+}
+
+.hero-right h4{
+    margin-top: 35%;
+    font-size: 35px;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+.size-row{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    justify-content: center;
+}
+
+.size-btn{
+    height: 34px;
+    width: 34px;
+    background: white;
+    border: 1px solid #d5c7ba;
+    font-size: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.size-btn:active{
+    background: #e6781f;
+    color: #ffffff;
+    border-color: #e6781f;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.size-guide{
+
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: black;
+    align-self: center;
+    cursor: default;
+
+}
+
+#colourtext{
+    margin-top: 2%;
+    font-size: 20px;
+}
+
+.colour-row{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+.color-btn {
+    height: 35px;
+    /* width: 100%;  */         /* yeh fix karo — 34px hatao */
+    margin: 1px 5px 0px 1px;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid #d5c7ba;
+    font-size: 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.color-btn.beige{ background: #e7d7c7; }
+.color-btn.red{ background: #d1523f; }
+.color-btn.black{ background: #2b2b2b; }
+.color-btn.white{ background: #ffffff; }
+/* .color-btn:active{
+    border-color: #e6781f;
+} */
+
+.Wishlist{
+    height: 40px;
+    width: 100%;
+    background: white;
+    border: 1px solid #f3b173;
+    font-size: 16px;
+    letter-spacing: 2px;
+    color: rgb(70, 68, 68);
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.Wishlist span i{
+    right: 100px;
+    display: inline-flex;
+    align-self: center;
+    color: rgb(70, 68, 68);
+    text-transform: uppercase;
+}
+
+.add-bag{
+    height: 40px;
+    width: 100%;
+    background: #e6781f;
+    border: 1px solid #e6781f;
+    font-size: 16px;
+    letter-spacing: 2px;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-transform: uppercase;
+}
+
+.imgbottom{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    padding: 18px 40px;
+
+}
+
+.imgbottom .there{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.imgbottom .there h4 {
+    font-size: 13px;
+    font-weight: 600;
+    color: #444;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.icon-wrap svg {
+    width: 20px;
+    height: 28px;
+}
+
+.imgbottom .there span i{
+    font-size: 20px;
+    font-weight: 500;
+}
